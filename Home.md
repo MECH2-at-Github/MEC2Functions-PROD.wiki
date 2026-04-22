@@ -14,8 +14,9 @@
 
 * Email address links: Starts a new email with a subject line entered. (clients: Firstname L - CCAP case ###. Providers: CCAP.)
 
-* "Period Selection" buttons added to each side. Single arrow buttons (‹ ›) change the selection one period per click. Double arrow buttons (« ») change the selection one period and then load that period.  
-  <img width="300" alt="mec2functions Period Navigation" src="https://github.com/user-attachments/assets/acc848e8-7e05-49f2-ad45-c0109a7f5ded" />
+* "Period Selection" buttons added to left and right sides. <img width="300" alt="mec2functions Period Navigation" src="https://github.com/user-attachments/assets/acc848e8-7e05-49f2-ad45-c0109a7f5ded" />
+  * Single arrow buttons (‹ ›) change the selection one period per click.
+  * Double arrow buttons (« ») change the selection one period and then load that period.  
 
 * [[Keyboard Hotkeys]] (ALT + _)
 
