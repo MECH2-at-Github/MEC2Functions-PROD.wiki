@@ -12,12 +12,10 @@
 
 * Pages with addresses have buttons to copy the mailing address to the clipboard. Email addresses have links that start a new email with a subject line entered.
 
-* "Period Selection" dropdown has buttons added to each side. Single arrow buttons (‹ ›) change the selection 1 period per click. Double arrow buttons (« ») change the selection 1 period and then load that period.
-  * « ‹ [Daterange - Dropdown] › »
+* "Period Selection" dropdown has buttons added to each side. Single arrow buttons (‹ ›) change the selection one period per click. Double arrow buttons (« ») change the selection one period and then load that period.  
+  <img width="300" alt="mec2functions Period Navigation" src="https://github.com/user-attachments/assets/acc848e8-7e05-49f2-ad45-c0109a7f5ded" />
 
-* Hotkeys are available! ALT + ?:
-  * N (new), W (wrap-up), S (save/select), C (cancel), E (edit), R (resend/return), A (add), D (delete), ArrowLeft (previous), ArrowRight (next)
-  * If Duplicate buttons are enabled in settings, the duplicate buttons will have the letter for the hotkey button underlined.
+* [[Keyboard Hotkeys]] (ALT + _)
 
 * Footer Links:
   * Many new sites added to the Footer. A few pages have extra links added (extra links are orange-ish in color. Example page: Maximum Rates.)
