@@ -1,10 +1,5 @@
 ### Site-wide Features
-* Primary Navigation buttons:
-  * 3 rows of buttons are available to navigate MEC2. All pages can be opened in a new tab by right clicking on the button. When MEC2 is in 'editing' mode, only Row 1 will be displayed.
-    * Row 1: GENERAL: Directly opens a page. The [ Case # ] field on the right is for a case number, and clicking [ Notes ] or [ Overview ] buttons opens the respective page in a new tab. Pressing enter opens CaseOverview.
-    * Row 2: CATEGORIES: Loads buttons in row 3. (The button order is set by worker role, which can be changed in the mec2functions dropdown that is located on the right end of the navigation dropdwn.)
-    * Row 3: PAGE: Dynamic buttons based on the Row 2 button clicked. Directly opens a page.
-      * On page load, the Category and Page buttons are highlighted.
+* [[Primary Navigation]] buttons
 
 * Focus on page load:
   * Almost all pages have a default field or button that is 'focused' on page load to allow for quicker data entry or button press. By default, spacebar 'pushes' a focused button.
