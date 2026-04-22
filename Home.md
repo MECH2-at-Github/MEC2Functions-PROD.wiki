@@ -6,16 +6,18 @@
 * Focus on page load:
   * Almost all pages have a default field or button that is 'focused' on page load to allow for quicker data entry or button press. By default, spacebar 'pushes' a focused button.
 
+* [[Page Specific Changes]]
+
 * Dark Mode will be selected if your Windows "Colors" theme is set to Dark.
 
 * Address copy buttons: Copies the mailing address to the clipboard.
 
 * Email address links: Starts a new email with a subject line entered. (clients: Firstname L - CCAP case ###. Providers: CCAP.)
 
-* "Period Selection" dropdown has buttons added to each side. Single arrow buttons (‹ ›) change the selection one period per click. Double arrow buttons (« ») change the selection one period and then load that period.  
+* "Period Selection" buttons added to each side. Single arrow buttons (‹ ›) change the selection one period per click. Double arrow buttons (« ») change the selection one period and then load that period.  
   <img width="300" alt="mec2functions Period Navigation" src="https://github.com/user-attachments/assets/acc848e8-7e05-49f2-ad45-c0109a7f5ded" />
 
 * [[Keyboard Hotkeys]] (ALT + _)
 
 * Footer Links:
-  * Many new sites added to the Footer. A few pages have extra links added (extra links are orange-ish in color. Example page: Maximum Rates.)
+  * Many sites added to the Footer. A few pages have extra links added (extra links are orange-ish in color. Example page: Maximum Rates.)
