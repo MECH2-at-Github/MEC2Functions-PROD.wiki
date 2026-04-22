@@ -6,8 +6,6 @@
 * Focus on page load:
   * Almost all pages have a default field or button that is 'focused' on page load to allow for quicker data entry or button press. By default, spacebar 'pushes' a focused button.
 
-* [[Page Specific Changes]]
-
 * Dark Mode will be selected if your Windows "Colors" theme is set to Dark.
 
 * Address copy buttons: Copies the mailing address to the clipboard.
@@ -22,3 +20,5 @@
 
 * Footer Links:
   * Many sites added to the Footer. A few pages have extra links added (extra links are orange-ish in color. Example page: Maximum Rates.)
+
+### [[Page Specific Changes]]
