@@ -11,4 +11,4 @@ Hotkeys are the ALT key plus the first letter of the button.
 * ArrowLeft (previous)
 * ArrowRight (next)
 
-  If Duplicate buttons are enabled in settings, the duplicate buttons will have the letter for the hotkey button underlined.
+  If [[Duplicate Buttons]] are enabled in settings, the duplicate buttons will have the letter for the hotkey button underlined.
