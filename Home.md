@@ -6,7 +6,7 @@
 * Focus on page load:
   * Almost all pages have a default field or button that is 'focused' on page load to allow for quicker data entry or button press. By default, spacebar 'pushes' a focused button.
 
-* Dark Mode will be selected if your Windows "Colors" theme is set to Dark.
+* Dark Mode will be selected if your Windows "Colors" theme is set to Dark (unless a color mode is selected in Stylus).
 
 * Address copy buttons: Copies the mailing address to the clipboard.
 
